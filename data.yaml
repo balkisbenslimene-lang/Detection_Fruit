@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 10
+names: ['apple', 'banana', 'grape', 'kiwi', 'lemon', 'orange', 'peach', 'pineapple', 'strawberry', 'watermelon']
+
+roboflow:
+  workspace: object-detection-fruit
+  project: fruit-smrhb
+  version: 7
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/object-detection-fruit/fruit-smrhb/dataset/7
